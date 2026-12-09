@@ -2,18 +2,13 @@
 
 export const site = {
   name: "Zendriq",
-  tagline: "Technical consulting and infrastructure engineering.",
+  tagline: "AI networking. Coming soon.",
   description:
-    "Zendriq reviews the software a business runs on — what could break, what it would cost, and what to fix first — then fixes it. Fixed-fee Baseline Assessment, about twelve days. For teams about to build something new, a discovery and architecture sprint before anyone writes code.",
-  email: "hello@zendriq.com",
+    "Zendriq is building AI for network engineering — discover the network you have, see how it fits together, and turn intent into configurations you can review before anything ships. Coming soon.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://zendriq.com",
-  // The drafting-sheet reference printed under the hero diagram.
-  sheetRef: "ZQ-001 · TECHNICAL SURFACE · REV B",
 };
 
-export const nav = [
-  { label: "Two ways in", href: "#tracks" },
-  { label: "What we do", href: "#services" },
-  { label: "How it runs", href: "#process" },
-  { label: "Coverage", href: "#coverage" },
+export const contacts = [
+  { name: "Liam McCabe", email: "liam.mccabe@zendriq.com" },
+  { name: "Jeff Vazquez", email: "jeff.vazquez@zendriq.com" },
 ];
