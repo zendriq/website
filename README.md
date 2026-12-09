@@ -1,6 +1,6 @@
 # Zendriq — website
 
-A single-page marketing site for Zendriq, built with Next.js (App Router) and plain CSS
+A coming-soon page for Zendriq (AI networking), built with Next.js (App Router) and plain CSS
 Modules. No UI framework, no runtime dependencies beyond React.
 
 ```bash
@@ -36,59 +36,14 @@ npx vercel --prod # production deploy
 
 | You want to change | File |
 | --- | --- |
-| Business name, email, tagline, domain | `lib/site.ts` |
-| Nav links | `lib/site.ts` |
-| Hero headline (speaks to the developer-left situation) and the technical-surface diagram | `components/Hero.tsx`, `components/BuildGraph.tsx` |
-| The two tracks (who each is for, what it starts with) | `components/Tracks.tsx` |
-| Service cards, and the fee shape on each | `components/Services.tsx` |
-| Both engagement timelines (the gantts) | `components/Process.tsx` |
-| Capability areas | `components/Coverage.tsx` |
-| Operating principles | `components/Principles.tsx` |
-| Contact copy and form | `components/Contact.tsx` |
+| Name, tagline, description, domain, contact emails | `lib/site.ts` |
+| Coming-soon copy and layout | `app/page.tsx`, `app/page.module.css` |
 | Colors, type scale, spacing | `app/globals.css` (`:root`) |
 | The logo mark | `public/logo.svg` → baked into `lib/logo.ts` |
 | Favicon | `app/icon.tsx` |
 | Social preview card | `app/opengraph-image.tsx` |
 
-**`hello@zendriq.com` is a placeholder.** Change it in `lib/site.ts` before you launch —
-it appears in the nav CTA, the contact form, the footer, the OG image and the
-structured data.
-
-The copy deliberately names no vendors, frameworks or industries — `Coverage.tsx`
-describes capability areas instead, so the site doesn't filter out work by implying a
-narrower practice than Zendriq runs.
-
-The site follows the **two-track** position in `Zendriq Business Plan` — one practice,
-two front doors:
-
-- **Track A — Assess & Remediate**: established businesses. Entry offer is the Baseline
-  Assessment, which is the flagship and is flagged *Start here*.
-- **Track B — Plan & Build**: startups. Entry offer is the discovery and architecture
-  sprint.
-
-Three rules the copy is built around, worth keeping:
-
-- **Managed support is not on the site.** It stays off until it can actually be staffed.
-- **Build is present but honest about capacity.** The note on the Build card and the
-  dashed bar in `Process.tsx` say one build at a time, never quoted against people we
-  haven't confirmed. Don't quietly upgrade that into a standing-team promise.
-- **Fractional CTO is not on the site.** It's in the offerings catalogue, but the
-  first-client push (`Zendriq Cold Outreach`) is the assessment. Add it back when there's
-  a retainer client to point at, not before.
-
-No prices are published. Every offering shows a fee *shape* and a duration instead,
-because the plan says to quote only after a scoping call.
-
-## The contact form
-
-The form composes a `mailto:` link and opens the visitor's email client. Nothing is
-sent from the page, so there's no backend, no API key, and no spam surface — it works
-the moment you deploy.
-
-To collect submissions server-side instead, add a route handler at
-`app/api/contact/route.ts`, post the form to it, and forward the message with
-[Resend](https://resend.com) or [Formspree](https://formspree.io). The form state in
-`components/Contact.tsx` is already there; only the `compose` function changes.
+This is a placeholder. The full site gets built later.
 
 ## Design notes
 

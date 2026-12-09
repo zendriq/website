@@ -48,7 +48,7 @@ export default function OpengraphImage() {
               color: "#6a665e",
             }}
           >
-            Consulting &amp; engineering
+            AI networking
           </div>
         </div>
 
@@ -63,8 +63,7 @@ export default function OpengraphImage() {
             maxWidth: 960,
           }}
         >
-          The person who built it has moved on. The software your business
-          runs on hasn&rsquo;t.
+          AI for the network you actually run.
         </div>
 
         <div
@@ -81,9 +80,9 @@ export default function OpengraphImage() {
           }}
         >
           <div style={{ display: "flex" }}>
-            Assess · Remediate · Architect · Build
+            Coming soon
           </div>
-          <div style={{ display: "flex", color: "#b33f00" }}>{site.email}</div>
+          <div style={{ display: "flex", color: "#b33f00" }}>zendriq.com</div>
         </div>
       </div>
     ),
